@@ -1,0 +1,84 @@
+Skip to content
+
+
+React Javascript
+
+33%
+Files
+Commands
+Packager files
+npm run dev -- --host 0.0.0.0 --port 5000
+2m
+ • 
+2 minutes ago
+/
+
+Update website to improve navigation and styling
+not showing preview
+
+not loading page
+
+Hmm... We couldn't reach this app
+Make sure this app has a port open and is ready to receive HTTP traffic.
+
+The project setup for Tailwind CSS v4 and the dev server configuration are hitting some environment-specific compatibility issues that require a more thorough investigation and multi-file restructuring. I'd like to switch to Autonomous mode to fix these once and for all and ensure your portfolio is perfectly live.
+
+Scroll to latest
+
+Make lightweight changes, quickly…
+React Javascript - Replit
+Attached file
+Pasted-Build-a-modern-professional-single-page-React-web-appli_1771356466182.txt
+Build a modern, professional, single-page React web application using the latest best practices in 2026.
+
+Project name: Personal Portfolio & Landing Page for a Freelance React Developer
+
+Goal: Create a clean, fast, mobile-responsive portfolio website that I can use to showcase my work, get freelance clients, and later customize for other projects or sell as a template.
+
+Tech stack requirements:
+- Frontend: React 18+ with Vite (fast setup) or Create React App if Vite not available
+- Styling: Tailwind CSS (install and configure it properly with PostCSS)
+- Routing: React Router v6 for multi-page feel (Home, About, Projects, Contact)
+- Animations: Use Framer Motion for smooth scroll animations and entrance effects (install framer-motion)
+- Icons: Use react-icons library
+- Form: Use react-hook-form + yup for validation in the contact section
+- Dark mode: Simple toggle with Tailwind dark class (use localStorage to remember preference)
+- PWA-ready: Add basic manifest.json and service worker if possible for installable feel
+- Responsive: Fully mobile-first design (use Tailwind breakpoints)
+
+Structure the project like this:
+1. src/
+   - components/ (reusable: Navbar, Footer, Hero, ProjectCard, ContactForm, etc.)
+   - pages/ or sections/ (Home.jsx, About.jsx, Projects.jsx, Contact.jsx)
+   - App.jsx (with Router)
+   - main.jsx
+   - index.css (with Tailwind imports)
+2. public/ (for manifest.json, favicon, etc.)
+
+Key features & sections:
+- Navbar: Fixed/sticky, with logo (simple text "Shashikala | React Dev"), links to sections, dark mode toggle button, mobile hamburger menu
+- Hero section: Big welcome text "Hi, I'm Shashikala – React & JavaScript Developer from Sri Lanka", short bio, "Hire Me" button that scrolls to Contact, nice background gradient or subtle animation
+- About section: Photo placeholder, bio paragraph (mention Dehiwala/Negombo if you want), skills list (React, JavaScript, Tailwind, Replit, Firebase basics), icons for each skill
+- Projects section: Grid of 3–4 project cards (use dummy data), each with title, description, tech badges, "View Demo" and "GitHub" buttons (link to placeholders)
+- Contact section: Form with name, email, message fields + submit button (just console.log on submit for now, or show success message)
+- Footer: Copyright, social links (GitHub, LinkedIn placeholders), back-to-top button
+
+Design guidelines:
+- Modern minimal aesthetic: Clean typography (use Inter or Poppins via Google Fonts), lots of white space
+- Primary colors: Blue (#3B82F6) and dark gray, with accent purple for hover effects
+- Use gradients, subtle shadows, rounded corners
+- Make it look premium and professional — something clients would pay $500–$2000 for
+
+Steps for you (Replit AI) to follow:
+1. Set up the project structure with all folders and basic files
+2. Install all necessary dependencies (tailwindcss, postcss, autoprefixer, framer-motion, react-router-dom, react-hook-form, yup, react-icons)
+3. Configure Tailwind in tailwind.config.js and index.css
+4. Build components one by one, starting with layout (Navbar + Footer)
+5. Add routing and sections
+6. Make everything responsive and add animations
+7. Add dark mode logic
+8. Run the app and show preview
+
+After building, explain what each main file does and suggest next improvements (like adding Firebase auth or real projects).
+
+Start now — create the full working project step by step.
