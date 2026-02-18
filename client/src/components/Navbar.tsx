@@ -8,7 +8,9 @@ import { Link as ScrollLink } from "react-scroll";
 const links = [
   { name: "Home", to: "hero" },
   { name: "About", to: "about" },
+  { name: "Experience", to: "experience" },
   { name: "Projects", to: "projects" },
+  { name: "Education", to: "education" },
   { name: "Contact", to: "contact" },
 ];
 
@@ -41,8 +43,8 @@ export function Navbar() {
               <div className="p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
                 <Code2 className="w-6 h-6 text-primary" />
               </div>
-              <span className="font-bold text-xl tracking-tight">
-                Shashikala<span className="text-primary">.dev</span>
+              <span className="font-bold text-lg md:text-xl tracking-tight">
+                Shashikala Udayangani<span className="text-primary hidden lg:inline"> | Junior Developer</span>
               </span>
           </Link>
 

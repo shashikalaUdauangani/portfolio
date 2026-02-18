@@ -1,0 +1,49 @@
+Build a modern, professional single-page React portfolio using current 2026 best practices.
+
+Project: Shashikala Udayangani – Junior Software Developer Portfolio
+
+Goal: Fast, clean, mobile-responsive site to showcase real CV, attract freelance clients & jobs, easy to customize later.
+
+Tech stack:
+- React 18+ with Vite
+- Tailwind CSS (via PostCSS)
+- React Router v6 (sections: Home, About, Projects, Experience, Education, Contact)
+- Framer Motion for smooth animations (fade-ins, hovers, scroll reveals)
+- react-icons for skill & social icons
+- react-hook-form + yup for contact form validation
+- Dark mode toggle (Tailwind dark class + localStorage)
+- Basic PWA support (manifest.json)
+- Fully mobile-first & responsive
+
+Project structure:
+- src/components/ (Navbar, Footer, Hero, SkillItem, ProjectCard, ExperienceItem, ContactForm, …)
+- src/pages/ (Home.jsx, About.jsx, Projects.jsx, Experience.jsx, Education.jsx, Contact.jsx)
+- App.jsx (with Router)
+- main.jsx
+- index.css (Tailwind imports)
+
+Key sections with exact real CV data:
+- Navbar: Sticky top, logo "Shashikala Udayangani | Junior Developer", smooth links to sections, dark mode switch, responsive mobile hamburger menu
+- Hero: Greeting "Hi, I'm Shashikala Udayangani – Junior Software Developer from Colombo, Sri Lanka", short professional summary, direct contacts: Udayangani.sh2000@gmail.com | +94 72 980 7120 | github.com/shashikalaUdauangani | linkedin.com/in/shashikala-udayangani-1013b8247, prominent "Hire Me" or "Get in Touch" button scrolls to Contact, modern gradient background + subtle Framer animation
+- About: Full professional summary text, skills displayed as grid/icons: Languages (Java, PHP, HTML, CSS, JavaScript), Frameworks & Platforms (WordPress, OpenCart), Specialties (SEO Optimization, Responsive Web Design, Social Media Integration), Tools (Git, Google Analytics, Canva), Other (Market Research, Digital Content Creation). Also add: Languages (Sinhala Native, English Intermediate – improving), Leadership (Former School Association President & Secretary, Sports Team Member), Interests (Web Development, UI/UX Design, SEO Analytics)
+- Projects: 3 responsive cards with real descriptions: 1. E-Commerce Website (OpenCart) – fully functional online store, secure payment gateway, 35% site speed optimization; 2. Business Website (WordPress) – responsive events company site, 40% lead generation improvement; 3. SEO Optimization Project – boosted Google ranking from page 5 to page 1 in 3 months via on-page SEO & content strategy. Include title, description, tech badges (e.g. OpenCart, WordPress, SEO), placeholder Demo / GitHub buttons
+- Experience: Clean timeline or card layout with real roles: • Social Media Manager – Digitus Holding (PVT) Ltd (Jan 2026–Present) • Cloud Platform Coordinator – Colombo Conferences (PVT) LTD (2025–Present): maintained WordPress/OpenCart sites, Zoom & Microsoft Teams handling • Marketing Assistant Intern – Jadetimes Media LLC (Remote, USA) (Jul–Dec 2025): content updates, keyword research, on-page SEO, content creation, +25% traffic • Marketing Assistant – Red Stone (PVT) LTD (2023–2024): SEO integration, user-friendly design, +30% engagement • Marketing Intern – Colombo Conferences (PVT) LTD (2022–2023): digital campaigns, social scheduling, analytics
+- Education: BSc Software Engineering – Java Institute for Advanced Technology (2022–Present); Higher National Diploma in Event Management (NVQ Level 6-2) – University College of Rathmalana (2022–Present); GCE Advanced Level (Mathematics Stream) – R/Child Jesus National School (2022)
+- Contact: Simple validated form (full name, email, phone, message), submit shows success toast (use react-toastify) or console.log for now
+- Footer: © 2026 Shashikala Udayangani, GitHub & LinkedIn icons/links, back-to-top button
+
+Design style: Premium minimal & modern – use Google Fonts (Inter or Poppins), generous white space, primary blue (#3B82F6), subtle purple accents on hover, light gradients, soft shadows, rounded corners, high contrast, fast loading, accessible.
+
+Steps for AI:
+1. Create full project structure & files
+2. Install dependencies: tailwindcss postcss autoprefixer framer-motion react-router-dom react-hook-form yup react-icons react-toastify
+3. Set up tailwind.config.js & index.css correctly
+4. Build layout components first (Navbar + Footer)
+5. Implement routing and fill all sections with real CV content above
+6. Add responsive design + Framer Motion animations
+7. Add dark mode toggle
+8. Make app runnable & preview
+
+After complete: Briefly explain main files and suggest next steps (add real profile photo, connect form to Firebase/EmailJS, add meta tags for SEO, deploy to Vercel/Netlify free).
+
+Start building the complete project step by step now.
