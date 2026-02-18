@@ -97,7 +97,8 @@ export function ContactForm() {
                     <Input 
                       placeholder="+94 77 123 4567" 
                       className="h-12 bg-background/50 focus:bg-background transition-colors"
-                      {...field} 
+                      {...field}
+                      value={field.value ?? ""} 
                     />
                   </FormControl>
                   <FormMessage />
