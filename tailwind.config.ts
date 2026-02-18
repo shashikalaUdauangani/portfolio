@@ -82,9 +82,12 @@ export default {
           offline: "rgb(156 163 175)",
         },
       },
+      backgroundSize: {
+        "300%": "300%",
+      },
       fontFamily: {
-        sans: ["var(--font-sans)"],
-        serif: ["var(--font-serif)"],
+        sans: ["Inter", "sans-serif"],
+        heading: ["Poppins", "sans-serif"],
         mono: ["var(--font-mono)"],
       },
       keyframes: {
